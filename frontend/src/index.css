@@ -43,7 +43,6 @@ footer,
   gap: 10px;
 }
 nav,
-footer,
 .heading {
   justify-content: space-between;
 }
@@ -380,7 +379,16 @@ dt {
 [role="alert"] {
   color: #b32c40;
 }
+footer span {
+  font-size: 15px;
+  font-weight: 750;
+  color: #28293e;
+}
 footer {
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 5px;
   margin-top: auto;
   border-top: 1px solid #dedfeb;
   padding: 22px 0;
@@ -507,9 +515,6 @@ footer {
   }
   .grid {
     grid-template-columns: 1fr;
-  }
-  footer {
-    flex-direction: column;
   }
 }
 .demo {
