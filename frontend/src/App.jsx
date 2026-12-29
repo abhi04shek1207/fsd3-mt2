@@ -5,13 +5,6 @@ import BrowseItems from "./pages/BrowseItems";
 import ReportItem from "./pages/ReportItem";
 import ItemDetails from "./pages/ItemDetails";
 export default function App() {
-  const [demo, setDemo] = useState(false);
-  useEffect(() => {
-    fetch("/api/storage")
-      .then((r) => r.json())
-      .then((d) => setDemo(d.temporary))
-      .catch(() => setDemo(true));
-  }, []);
   const [hash, set] = useState(location.hash);
   useEffect(() => {
     function navigate() {
@@ -25,12 +18,6 @@ export default function App() {
   return (
     <>
       <Navbar page={page} />
-      {demo && (
-        <aside className="demo">
-          Demo mode · Use sample details only. Reports reset when the server
-          restarts.
-        </aside>
-      )}
       <main key={hash}>
         {page === "browse" ? (
           <BrowseItems filter={id} />

@@ -10,9 +10,6 @@ app.use("/api", (req, res, next) => {
   res.set("Cache-Control", "no-store");
   next();
 });
-app.get("/api/storage", (req, res) =>
-  res.json({ temporary: !!app.locals.demo }),
-);
 app.get("/api/health", (req, res) =>
   res.sendStatus(mongoose.connection.readyState === 1 ? 200 : 503),
 );

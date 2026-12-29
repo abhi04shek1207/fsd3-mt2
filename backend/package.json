@@ -1,1 +1,16 @@
-{"name":"campus-return-api","private":true,"type":"module","scripts":{"start":"node server.js","dev":"node --watch server.js","test":"node --test","postinstall":"node config/prepare.js"},"dependencies":{"dotenv":"^16.6.1","express":"^5.3.0","helmet":"^8.3.1","mongodb-memory-server-core":"^10.4.3","mongoose":"^8.24.15"}}
+{
+  "name": "campus-return-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "helmet": "^8.3.1",
+    "mongoose": "^8.24.15"
+  }
+}
