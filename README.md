@@ -2,7 +2,9 @@
 
 **Abhishek Bhardwaj** · **2500320100041** · ABES Engineering College · FSD MT2
 
-[Open Campus Loop on Render](https://campus-loop-2500320100041.onrender.com)
+## Live deployment
+
+**Render** · [https://campus-loop-2500320100041.onrender.com](https://campus-loop-2500320100041.onrender.com)
 
 If Atlas is unreachable at startup on Render, the yellow demo notice indicates a temporary MongoDB instance. Demo reports are lost when the instance restarts. Use sample data only. Set REQUIRE_ATLAS=true to disable this fallback.
 
