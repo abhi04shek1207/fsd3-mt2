@@ -512,3 +512,11 @@ footer {
     flex-direction: column;
   }
 }
+.demo {
+  padding: 9px 16px;
+  background: #fff1cc;
+  text-align: center;
+  color: #664515;
+  font-size: 13px;
+  font-weight: 650;
+}

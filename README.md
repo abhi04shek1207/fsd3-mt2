@@ -2,6 +2,10 @@
 
 **Abhishek Bhardwaj** · **2500320100041** · ABES Engineering College · FSD MT2
 
+[Open Campus Loop on Render](https://campus-loop-2500320100041.onrender.com)
+
+If Atlas is unreachable at startup on Render, the yellow demo notice indicates a temporary MongoDB instance. Demo reports are lost when the instance restarts. Use sample data only. Set REQUIRE_ATLAS=true to disable this fallback.
+
 Report a missing item, search for a match, and track the handover to its owner. The dashboard shows the five most recent reports and totals for all, lost, found, open and returned items.
 
 [Deploy to Render](https://render.com/deploy?repo=https://github.com/abhi04shek1207/fsd3-mt2) · [Source code](https://github.com/abhi04shek1207/fsd3-mt2)
