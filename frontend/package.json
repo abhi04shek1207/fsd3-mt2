@@ -1,0 +1,1 @@
+{"name":"campus-return-ui","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"@fontsource-variable/manrope":"^6.0.0","@vitejs/plugin-react":"^4.7.0","lucide-react":"^0.468.0","react":"^19.3.1","react-dom":"^19.3.1","vite":"^6.4.6"}}
